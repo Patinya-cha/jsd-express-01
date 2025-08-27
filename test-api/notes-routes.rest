@@ -1,0 +1,25 @@
+###POST request to add new member
+POST http://localhost:3000/notes
+Content-Type: application/json
+
+{
+    "name": "Jelly",
+    "lastname":"Bear",
+    "position": "Dessert"
+}
+
+### GET request to read member
+GET http://localhost:3000/notes
+
+###PUT request to update a member
+PUT http://localhost:3000/notes/68aea514f3bd3eff29056667
+Content-Type: application/json
+
+{
+    "name": "Jelly",
+    "lastname":"Bear",
+    "position": "Bear"
+}
+
+###DELETE request to delete a member
+DELETE http://localhost:3000/notes/68aea514f3bd3eff29056667
